@@ -1,0 +1,68 @@
+_wandb:
+    value:
+        cli_version: 0.23.0
+        e:
+            5uewnbi09mv6pzogwcqzr8lzb5sj9lkr:
+                codePath: train.py
+                codePathLocal: train.py
+                cpu_count: 8
+                cpu_count_logical: 16
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "384281116672"
+                        used: "320053907456"
+                email: tagrikli@gmail.com
+                executable: /home/tagrikli/Desktop/Codes/Kriptokrasi/.venv/bin/python3
+                gpu: NVIDIA GeForce RTX 3060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3840
+                      memoryTotal: "6442450944"
+                      name: NVIDIA GeForce RTX 3060 Laptop GPU
+                      uuid: GPU-e1a37103-8498-2754-136f-345c54e05550
+                host: Indigo
+                memory:
+                    total: "33451016192"
+                os: Linux-6.17.3-arch2-1-x86_64-with-glibc2.42
+                program: /home/tagrikli/Desktop/Codes/Kriptokrasi/train.py
+                python: CPython 3.12.11
+                root: /home/tagrikli/Desktop/Codes/Kriptokrasi
+                startedAt: "2025-11-20T13:59:35.040775Z"
+                writerId: 5uewnbi09mv6pzogwcqzr8lzb5sj9lkr
+        m: []
+        python_version: 3.12.11
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 16
+            "4": 3.12.11
+            "5": 0.23.0
+            "12": 0.23.0
+            "13": linux-x86_64
+batch_size:
+    value: 512
+epochs:
+    value: 100
+gradient_clip_norm:
+    value: 1
+horizon:
+    value: 12
+learning_rate:
+    value: 0.0001
+patience:
+    value: 10
+random_seed:
+    value: 42
+seq_len:
+    value: 256
+weight_decay:
+    value: 0.0001

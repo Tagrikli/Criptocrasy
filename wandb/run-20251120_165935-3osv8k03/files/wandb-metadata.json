@@ -1,0 +1,36 @@
+{
+  "os": "Linux-6.17.3-arch2-1-x86_64-with-glibc2.42",
+  "python": "CPython 3.12.11",
+  "startedAt": "2025-11-20T13:59:35.040775Z",
+  "program": "/home/tagrikli/Desktop/Codes/Kriptokrasi/train.py",
+  "codePath": "train.py",
+  "codePathLocal": "train.py",
+  "email": "tagrikli@gmail.com",
+  "root": "/home/tagrikli/Desktop/Codes/Kriptokrasi",
+  "host": "Indigo",
+  "executable": "/home/tagrikli/Desktop/Codes/Kriptokrasi/.venv/bin/python3",
+  "cpu_count": 8,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "384281116672",
+      "used": "320053907456"
+    }
+  },
+  "memory": {
+    "total": "33451016192"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "memoryTotal": "6442450944",
+      "cudaCores": 3840,
+      "architecture": "Ampere",
+      "uuid": "GPU-e1a37103-8498-2754-136f-345c54e05550"
+    }
+  ],
+  "cudaVersion": "13.0",
+  "writerId": "5uewnbi09mv6pzogwcqzr8lzb5sj9lkr"
+}
